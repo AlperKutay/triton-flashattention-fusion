@@ -1,0 +1,4 @@
+torch==2.14.1
+triton==3.8.0
+numpy
+matplotlib
